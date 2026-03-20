@@ -1,0 +1,198 @@
+﻿country,iso3,total_waste_mt,main_sources,recycling_rate_pct,per_capita_waste_kg,coastal_waste_risk,mismanaged_per_capita_kg,recycled_t,incinerated_t,mismanaged_t,landfilled_t,recycled_share_pct,incinerated_share_pct,mismanaged_share_pct,landfilled_share_pct,plastic_imports_t,ocean_share_pct
+Afghanistan,AFG,0.45,Consumer_Packaging,0.5,11.4,Low,,,,,,,,,,13905.018,
+Angola,AGO,0.11,Consumer_Packaging,0.4,3.3,High,7.4452786,,,,,,,,,1670.4862,0.08780366
+Albania,ALB,0.31,Consumer_Packaging,15.6,107.9,Medium,24.239153,,,,,,,,,76.316,0.15978225
+United Arab Emirates,ARE,,,,,,0.52553475,,,,,,,,,2662.8965,0.001429362
+Argentina,ARG,1.98,Consumer_Packaging,14.2,43.5,Medium,10.401912,,,,,,,,,2231.634,0.42237645
+Armenia,ARM,0.28,Consumer_Packaging,9.8,94.2,Low,,,,,,,,,,203.45776,
+Antigua and Barbuda,ATG,,,,,,6.4639177,,,,,,,,,0.005,0.000204195
+Australia,AUS,1.67,Consumer_Packaging,13.2,64.8,Medium,0.20894338,,,,,,,,,9502.624,0.003267113
+Austria,AUT,1.48,Industrial_Packaging,56.4,164.8,Low,,,,,,,,,,184700.16,
+Azerbaijan,AZE,0.99,Consumer_Packaging,18.2,96.8,Medium,,,,,,,,,,25548.514,
+Burundi,BDI,0.21,Consumer_Packaging,0.8,17.3,Low,,,,,,,,,,0.562,
+Belgium,BEL,1.52,Industrial_Packaging,43.2,131.2,Low,0.19793743,,,,,,,,,348190.84,0.003471308
+Benin,BEN,0.09,Consumer_Packaging,0.6,7.3,High,11.298618,,,,,,,,,704.717,0.16733745
+Burkina Faso,BFA,0.14,Consumer_Packaging,0.4,6.5,Low,15.61429,,,,,,,,,422.125,0.0
+Bangladesh,BGD,1.61,Consumer_Packaging,8.4,9.7,High,6.2681084,,,,,,,,,12756.985,2.515677
+Bulgaria,BGR,1.05,Consumer_Packaging,31.5,152.3,Medium,0.4452857,,,,,,,,,0.0,0.000714681
+Bahrain,BHR,0.69,Consumer_Packaging,4.5,397.7,High,0.63558805,,,,,,,,,1329.3779,0.0
+Bahamas,BHS,,,,,,5.686375,,,,,,,,,13.152271,0.002041946
+Bosnia and Herzegovina,BIH,0.34,Consumer_Packaging,13.2,104.5,Low,16.828537,,,,,,,,,1582.8278,0.000612584
+Belarus,BLR,1.09,Industrial_Consumer,7.2,115.7,Low,,,,,,,,,,3146.321,
+Belize,BLZ,,,,,,15.438461,,,,,,,,,0.019778,0.038184386
+Bolivia,BOL,0.77,Consumer_Packaging,2.8,65.3,Low,,,,,,,,,,357.02542,
+Brazil,BRA,5.96,Consumer_Packaging,1.2,28.1,Medium,15.620469,,,,,,,,,0.0,3.8591752
+Barbados,BRB,,,,,,3.0383275,,,,,,,,,0.87,0.004594378
+Brunei,BRN,0.12,Consumer_Packaging,8.9,269.4,High,1.5981524,,,,,,,,,5.195295,0.013681036
+Bhutan,BTN,0.05,Consumer_Packaging,12.3,64.2,Low,,,,,,,,,,36.629,
+Botswana,BWA,0.07,Consumer_Packaging,8.9,29.3,Low,,,,,,,,,,39.684,
+Central African Republic,CAF,0.04,Consumer_Packaging,0.2,8.1,Low,,,,,,,,,,1.125,
+Canada,CAN,3.89,Packaging_Consumer,9.4,102.1,Low,0.63048303,,,,,,,,,156736.25,0.024299152
+Chile,CHL,1.25,Consumer_Packaging,8.9,64.7,High,1.623417,,,,,,,,,2356.56,0.032875326
+China,CHN,59.08,Packaging_Industrial,29.8,41.2,High,8.559308,8376888.0,15550022.0,17702495.0,23809200.0,12.801141,23.762764,27.052065,36.384026,310.18,7.2189927
+Ivory Coast,CIV,0.18,Consumer_Packaging,1.2,6.7,High,11.339348,,,,,,,,,0.022,0.4884334
+Cameroon,CMR,0.19,Consumer_Packaging,1.2,7.0,High,22.368141,,,,,,,,,234.248,1.08948
+Democratic Republic of Congo,COD,0.24,Consumer_Packaging,0.4,2.6,Medium,15.781936,,,,,,,,,443.529,0.04288086
+Republic of Congo,COG,0.08,Consumer_Packaging,0.9,14.2,High,12.133618,,,,,,,,,0.577,0.06901776
+Colombia,COL,1.54,Consumer_Packaging,7.8,30.1,Medium,1.6975704,,,,,,,,,3714.1145,0.04400393
+Comoros,COM,0.02,Consumer_Packaging,0.4,22.7,High,69.51586,,,,,,,,,34.075,0.0
+Cape Verde,CPV,0.02,Consumer_Packaging,3.4,35.6,High,6.4872727,,,,,,,,,0.518,0.0
+Costa Rica,CRI,0.89,Consumer_Packaging,13.2,172.8,High,1.139263,,,,,,,,,4655.546,0.045943778
+Cyprus,CYP,0.65,Consumer_Packaging,16.4,531.1,Medium,0.69808173,,,,,,,,,9256.462,0.000306292
+Czech Republic,CZE,1.43,Industrial_Packaging,41.7,133.9,Low,,,,,,,,,,214635.7,
+Germany,DEU,6.28,Automotive_Packaging,56.1,75.6,Low,0.6067747,,,,,,,,,513083.75,0.013681036
+Djibouti,DJI,0.03,Consumer_Packaging,1.1,29.7,High,10.563655,,,,,,,,,2027.46,0.000408389
+Dominica,DMA,,,,,,15.027778,,,,,,,,,0.001,0.005411156
+Denmark,DNK,1.35,Packaging_Consumer,42.3,232.1,Low,0.067567565,,,,,,,,,96010.13,0.000918876
+Dominican Republic,DOM,1.07,Consumer_Packaging,2.8,97.6,High,18.066673,,,,,,,,,2186.9216,0.64076257
+Algeria,DZA,1.15,Consumer_Packaging,4.3,25.9,High,17.758995,,,,,,,,,4032.3547,0.5895097
+Ecuador,ECU,1.11,Consumer_Packaging,4.1,61.8,High,6.2620583,,,,,,,,,0.08592,0.11598251
+Egypt,EGY,2.01,Consumer_Packaging,6.5,19.3,High,14.299618,,,,,,,,,31758.676,0.25228238
+Eritrea,ERI,0.05,Consumer_Packaging,0.3,13.9,High,24.045753,,,,,,,,,695.429,0.00490067
+Western Sahara,ESH,0.01,Consumer_Packaging,0.2,18.5,High,7.0687284,,,,,,,,,,0.003879697
+Spain,ESP,2.58,Consumer_Packaging,37.8,54.9,Medium,0.4354152,,,,,,,,,0.0,0.02399286
+Estonia,EST,0.71,Industrial_Packaging,31.8,534.6,Low,0.4524887,,,,,,,,,7605.216,0.001225167
+Ethiopia,ETH,0.31,Consumer_Packaging,0.7,2.6,Low,,,,,,,,,,4881.635,
+Finland,FIN,1.33,Industrial_Packaging,42.1,240.2,Low,0.47378886,,,,,,,,,7820.342,0.0
+Fiji,FJI,0.07,Consumer_Packaging,6.7,76.9,High,4.334831,,,,,,,,,0.59992,0.03726551
+France,FRA,4.98,Packaging_Consumer,27.3,73.1,Low,0.42653155,,,,,,,,,136182.67,0.02399286
+Micronesia,FSM,0.01,Consumer_Packaging,1.5,86.3,High,,,,,,,,,,3.039,
+Gabon,GAB,0.06,Consumer_Packaging,2.3,26.4,High,2.7570179,,,,,,,,,10.0,0.04543329
+United Kingdom,GBR,5.03,Packaging_Consumer,46.2,74.3,Low,0.4429735,,,,,,,,,0.0,0.07177439
+Georgia,GEO,0.33,Consumer_Packaging,11.2,88.3,Medium,0.0768076,,,,,,,,,145.70369,0.000306292
+Ghana,GHA,0.22,Consumer_Packaging,4.5,7.0,High,17.095207,,,,,,,,,0.0,0.42727712
+Guinea,GIN,0.08,Consumer_Packaging,0.5,6.0,High,11.588521,,,,,,,,,377.637,0.23962232
+Guadeloupe,GLP,,,,,,0.405,,,,,,,,,38.562,0.000408389
+Gambia,GMB,0.02,Consumer_Packaging,0.5,8.1,High,14.946763,,,,,,,,,25.37,0.042982955
+Guinea-Bissau,GNB,0.04,Consumer_Packaging,0.3,19.8,High,10.653306,,,,,,,,,0.4,0.025218029
+Equatorial Guinea,GNQ,,,,,,6.9343657,,,,,,,,,,0.0413494
+Greece,GRC,1.45,Consumer_Packaging,21.3,139.2,Medium,0.4302492,,,,,,,,,0.0,0.022053013
+Grenada,GRD,,,,,,12.116072,,,,,,,,,0.0213,0.013272647
+Guatemala,GTM,,,,,,17.689722,,,,,,,,,14297.754,0.7291788
+French Guiana,GUF,,,,,,0.4329897,,,,,,,,,,0.000714681
+Guyana,GUY,,,,,,35.20434,,,,,,,,,0.04704,0.12721321
+Hong Kong,HKG,,,,,,0.7774341,,,,,,,,,9905.727,0.011434896
+Honduras,HND,,,,,,14.979992,,,,,,,,,1117.8494,0.24870898
+Croatia,HRV,0.97,Consumer_Packaging,33.7,238.1,Medium,4.247942,,,,,,,,,46172.2,0.022869792
+Haiti,HTI,,,,,,21.128296,,,,,,,,,,0.7074321
+Hungary,HUN,1.37,Industrial_Packaging,30.1,141.5,Low,,,,,,,,,,0.0,
+Indonesia,IDN,5.85,Food_Packaging,11.8,21.3,Very_High,3.0456574,,,,,,,,,252473.02,5.7514462
+India,IND,26.33,Consumer_Goods,11.5,19.3,High,9.509608,2469077.0,770517.0,8558165.0,6720652.0,13.333093,4.1608157,46.214355,36.29173,55354.395,12.916634
+Ireland,IRL,1.29,Consumer_Packaging,31.2,257.3,Low,0.5479312,,,,,,,,,30727.105,0.011741187
+Iran,IRN,,,,,,5.98168,,,,,,,,,2731.068,0.09474628
+Iraq,IRQ,0.39,Consumer_Packaging,1.2,9.6,Medium,12.510074,,,,,,,,,,0.006840518
+Iceland,ISL,0.57,Consumer_Packaging,55.6,1564.4,Low,0.44542772,,,,,,,,,1.427575,0.0
+Israel,ISR,1.23,Consumer_Packaging,14.5,133.7,Medium,0.7113511,,,,,,,,,5252.8433,0.00336921
+Italy,ITA,3.83,Packaging_Industrial,41.2,63.4,Medium,0.64084226,,,,,,,,,202140.31,0.042268276
+Jamaica,JAM,,,,,,16.84973,,,,,,,,,68.176,0.23829506
+Jordan,JOR,0.83,Consumer_Packaging,7.8,80.6,Medium,12.316868,,,,,,,,,199.86786,0.000102097
+Japan,JPN,7.99,Packaging_Electronics,84.8,63.2,Medium,0.28128645,,,,,,,,,7635.311,0.18734851
+Kazakhstan,KAZ,1.19,Industrial_Consumer,4.5,62.8,Low,2.9239395,,,,,,,,,577.985,0.001327265
+Kenya,KEN,0.29,Consumer_Packaging,7.8,5.3,High,5.514456,,,,,,,,,6053.238,0.026443196
+Kyrgyzstan,KGZ,0.25,Consumer_Packaging,4.5,37.8,Low,,,,,,,,,,2107.656,
+Cambodia,KHM,0.53,Consumer_Packaging,5.4,31.2,High,15.011524,,,,,,,,,134.91628,0.11363427
+Kiribati,KIR,0.01,Consumer_Packaging,2.1,82.4,High,0.62711865,,,,,,,,,0.051,0.0
+Saint Kitts and Nevis,KNA,,,,,,1.8301886,,,,,,,,,0.018,0.000102097
+South Korea,KOR,2.91,Electronics_Packaging,59.1,56.7,Medium,0.237306,,,,,,,,,0.0,0.039511647
+Kuwait,KWT,0.85,Consumer_Packaging,10.2,195.4,High,0.62752557,,,,,,,,,90.731,0.000714681
+Laos,LAO,0.49,Consumer_Packaging,1.8,66.2,Medium,,,,,,,,,,21989.053,
+Lebanon,LBN,0.81,Consumer_Packaging,6.4,119.1,High,6.800175,,,,,,,,,276.45267,0.06983454
+Liberia,LBR,0.05,Consumer_Packaging,0.2,9.7,High,8.087908,,,,,,,,,,0.26933262
+Libya,LBY,0.37,Consumer_Packaging,0.8,53.2,High,27.819832,,,,,,,,,25.308,0.08974351
+Saint Lucia,LCA,,,,,,23.36612,,,,,,,,,7.1170697,0.04584168
+Sri Lanka,LKA,1.01,Consumer_Packaging,29.8,46.7,High,7.2906585,,,,,,,,,6131.509,0.98564714
+Lesotho,LSO,0.05,Consumer_Packaging,0.7,23.2,Low,14.301647,,,,,,,,,0.30379,0.0
+Lithuania,LTU,0.93,Industrial_Packaging,45.3,334.8,Low,0.37572464,,,,,,,,,102951.11,0.000714681
+Luxembourg,LUX,0.61,Industrial_Packaging,48.9,957.8,Low,,,,,,,,,,9432.211,
+Latvia,LVA,0.73,Industrial_Packaging,43.2,386.8,Low,0.5007866,,,,,,,,,17539.664,0.000918876
+Morocco,MAR,1.17,Consumer_Packaging,7.8,31.2,High,8.101777,,,,,,,,,6334.247,0.18377511
+Monaco,MCO,,,,,,0.12820512,,,,,,,,,,0.0
+Moldova,MDA,0.28,Consumer_Packaging,12.3,69.7,Low,,,,,,,,,,1.462041,
+Madagascar,MDG,0.21,Consumer_Packaging,2.1,7.4,High,0.93626016,,,,,,,,,323.59766,0.0791254
+Maldives,MDV,0.04,Consumer_Packaging,3.2,72.8,Very_High,0.11299435,,,,,,,,,5.79,0.0
+Mexico,MEX,4.43,Consumer_Packaging,6.7,34.2,High,3.3753526,,,,,,,,,0.0,0.35856566
+Marshall Islands,MHL,0.01,Consumer_Packaging,1.8,168.5,High,0.27118644,,,,,,,,,,0.0
+North Macedonia,MKD,0.29,Consumer_Packaging,17.8,139.2,Low,,,,,,,,,,906.228,
+Mali,MLI,0.12,Consumer_Packaging,0.3,5.8,Low,,,,,,,,,,209.93712,
+Malta,MLT,0.59,Consumer_Packaging,11.2,1331.5,Medium,0.58863634,,,,,,,,,33.169,0.0
+Myanmar,MMR,0.51,Consumer_Packaging,2.1,9.3,High,8.038339,,,,,,,,,12315.719,0.2597355
+Montenegro,MNE,0.63,Consumer_Packaging,3.4,1004.8,Medium,0.025477707,,,,,,,,,4.4316897,0.0
+Mongolia,MNG,0.47,Consumer_Packaging,0.9,141.6,Low,,,,,,,,,,10.446401,
+Mozambique,MOZ,0.17,Consumer_Packaging,0.9,5.3,High,14.306527,,,,,,,,,806.513,0.2597355
+Mauritania,MRT,0.07,Consumer_Packaging,0.4,14.8,High,4.5947857,,,,,,,,,101.807,0.012966355
+Martinique,MTQ,,,,,,0.36968085,,,,,,,,,39.91,0.00224614
+Mauritius,MUS,0.08,Consumer_Packaging,15.4,62.8,High,0.23543307,,,,,,,,,5.534,0.0
+Malawi,MWI,0.19,Consumer_Packaging,0.5,9.7,Low,,,,,,,,,,0.0,
+Malaysia,MYS,2.31,Industrial_Consumer,24.3,70.2,High,25.491518,,,,,,,,,433474.9,7.463107
+Namibia,NAM,0.09,Consumer_Packaging,12.3,35.1,High,8.373548,,,,,,,,,50.34261,0.000204195
+New Caledonia,NCL,0.04,Consumer_Packaging,23.4,138.6,High,,,,,,,,,,0.059,
+Niger,NER,0.11,Consumer_Packaging,0.2,4.4,Low,,,,,,,,,,74.26,
+Nigeria,NGA,1.53,Consumer_Packaging,2.1,7.3,High,9.698006,,,,,,,,,5772.13,1.9030933
+Nicaragua,NIC,,,,,,16.935839,,,,,,,,,1034.614,0.14957252
+Netherlands,NLD,1.78,Industrial_Packaging,55.9,102.8,Low,0.890975,,,,,,,,,654698.0,0.027668364
+Norway,NOR,1.31,Industrial_Packaging,44.5,243.1,Low,0.2777468,,,,,,,,,4129.724,0.0
+Nepal,NPL,0.38,Consumer_Packaging,5.6,12.8,Low,,,,,,,,,,1.532394,
+Nauru,NRU,0.01,Consumer_Packaging,0.9,927.8,High,,,,,,,,,,,
+New Zealand,NZL,,,,,,0.3583525,,,,,,,,,416.586,0.006942615
+Oman,OMN,0.79,Consumer_Packaging,3.2,151.9,High,0.25145727,,,,,,,,,2589.333,0.000102097
+Pakistan,PAK,1.59,Consumer_Packaging,3.2,7.1,High,6.2173486,,,,,,,,,46233.316,0.08913093
+Panama,PAN,0.87,Consumer_Packaging,5.4,198.6,High,8.558408,,,,,,,,,64.881,0.53468347
+Peru,PER,1.21,Consumer_Packaging,2.3,36.4,High,4.315995,,,,,,,,,12572.362,0.026443196
+Philippines,PHL,1.63,Food_Packaging,9.1,14.8,Very_High,37.23096,,,,,,,,,3445.8118,36.38451
+Palau,PLW,0.01,Consumer_Packaging,12.3,437.2,High,6.4444447,,,,,,,,,66.283295,0.000714681
+Papua New Guinea,PNG,0.15,Consumer_Packaging,1.2,16.5,High,13.621012,,,,,,,,,23.026,0.31231558
+Poland,POL,2.21,Packaging_Industrial,34.5,58.3,Low,0.37278295,,,,,,,,,0.0,0.002960821
+Puerto Rico,PRI,,,,,,0.44084555,,,,,,,,,,0.007248907
+North Korea,PRK,,,,,,0.01254578,,,,,,,,,,0.005104864
+Portugal,PRT,1.39,Consumer_Packaging,31.2,135.8,Medium,0.373362,,,,,,,,,72578.79,0.007759393
+Paraguay,PRY,0.75,Consumer_Packaging,4.1,104.2,Low,,,,,,,,,,7386.113,
+Palestine,PSE,,,,,,0.42742422,,,,,,,,,11.015541,0.012047479
+Qatar,QAT,0.55,Consumer_Packaging,8.9,188.7,High,0.54096043,,,,,,,,,1502.6952,0.0
+Reunion,REU,,,,,,0.26209223,,,,,,,,,,0.0
+Romania,ROU,1.41,Consumer_Packaging,13.8,73.4,Medium,2.6935709,,,,,,,,,58447.42,0.008167783
+Russia,RUS,5.84,Industrial_Consumer,5.6,40.2,Medium,2.4911497,,,,,,,,,38523.395,0.05533673
+Rwanda,RWA,0.23,Consumer_Packaging,11.2,17.4,Low,,,,,,,,,,533.4578,
+Saudi Arabia,SAU,1.65,Consumer_Packaging,4.5,46.9,Medium,0.20940208,,,,,,,,,26131.137,0.000306292
+Sudan,SDN,0.35,Consumer_Packaging,0.4,7.9,Medium,18.256721,,,,,,,,,159.4182,0.010822312
+Senegal,SEN,0.16,Consumer_Packaging,1.8,9.4,High,4.0292096,,,,,,,,,0.0,0.01725444
+Singapore,SGP,1.27,Industrial_Packaging,59.8,217.9,Medium,0.42522398,,,,,,,,,314.26843,0.016743954
+Solomon Islands,SLB,0.03,Consumer_Packaging,0.8,42.9,High,5.2537313,,,,,,,,,645.5037,0.010209728
+Sierra Leone,SLE,0.06,Consumer_Packaging,0.4,7.3,High,11.677845,,,,,,,,,778.614,0.37000054
+El Salvador,SLV,,,,,,3.3611715,,,,,,,,,5849.903,0.0824946
+Somalia,SOM,0.33,Consumer_Packaging,0.1,20.4,High,0.002719679,,,,,,,,,,0.000204195
+Kosovo,SRB,0.21,Consumer_Packaging,8.9,115.7,Low,,,,,,,,,,16700.033,
+Sao Tome and Principe,STP,0.01,Consumer_Packaging,0.8,45.2,High,9.623256,,,,,,,,,0.0003,0.007861491
+Suriname,SUR,,,,,,39.4716,,,,,,,,,4.583,0.17121714
+Slovakia,SVK,1.13,Industrial_Packaging,38.9,207.1,Low,0.31500825,,,,,,,,,0.0,0.0
+Slovenia,SVN,0.91,Industrial_Packaging,42.1,436.5,Low,0.4059644,,,,,,,,,112741.586,0.00112307
+Sweden,SWE,1.51,Packaging_Industrial,50.6,146.3,Low,0.4239737,,,,,,,,,179476.64,0.003675502
+Eswatini,SWZ,0.03,Consumer_Packaging,1.2,25.6,Low,,,,,,,,,,23.12898,
+Seychelles,SYC,0.01,Consumer_Packaging,18.9,101.2,High,0.33673468,,,,,,,,,0.064,0.0
+Syria,SYR,0.41,Consumer_Packaging,0.4,24.7,Medium,0.029408319,,,,,,,,,15849.893,0.00449228
+Chad,TCD,0.09,Consumer_Packaging,0.1,5.4,Low,,,,,,,,,,,
+Togo,TGO,0.07,Consumer_Packaging,0.8,8.3,High,15.068423,,,,,,,,,567.683,0.044514414
+Thailand,THA,2.41,Consumer_Packaging,17.6,34.5,High,19.557205,,,,,,,,,149177.06,2.3284307
+Tajikistan,TJK,0.22,Consumer_Packaging,3.2,22.7,Low,,,,,,,,,,1123.315,
+Turkmenistan,TKM,0.35,Consumer_Packaging,2.1,57.3,Low,,,,,,,,,,115.223,
+East Timor,TLS,0.06,Consumer_Packaging,2.3,44.7,High,13.336427,,,,,,,,,2.45,0.07299956
+Tonga,TON,0.01,Consumer_Packaging,3.2,92.7,High,6.4038463,,,,,,,,,6.149,0.0
+Trinidad and Tobago,TTO,0.67,Consumer_Packaging,3.2,478.6,High,52.42939,,,,,,,,,165.493,0.36316004
+Tunisia,TUN,1.03,Consumer_Packaging,4.1,85.9,High,24.757418,,,,,,,,,2130.696,0.07024293
+Turkey,TUR,3.21,Consumer_Packaging,12.1,38.5,High,19.850294,,,,,,,,,677663.06,1.462952
+Tuvalu,TUV,0.01,Consumer_Packaging,1.2,833.3,High,,,,,,,,,,,
+Taiwan,TWN,,,,,,0.3155548,,,,,,,,,,0.054213658
+Tanzania,TZA,0.27,Consumer_Packaging,5.4,4.4,High,29.590553,,,,,,,,,507.41614,0.5906328
+Uganda,UGA,0.25,Consumer_Packaging,2.3,5.3,Low,,,,,,,,,,3172.276,
+Ukraine,UKR,1.47,Consumer_Packaging,3.4,33.7,Medium,8.950698,,,,,,,,,10015.395,0.08770157
+Uruguay,URY,0.95,Consumer_Packaging,35.2,272.4,Medium,26.753323,,,,,,,,,77.10088,0.10189309
+United States,USA,42.02,Packaging_Consumer,32.1,127.5,Medium,0.8128151,3269750.0,13897049.0,2587695.0,53086564.0,4.4888835,19.078594,3.5525227,72.880005,0.0,0.2481985
+Uzbekistan,UZB,0.42,Consumer_Packaging,3.4,12.3,Low,,,,,,,,,,0.0,
+Saint Vincent and the Grenadines,VCT,,,,,,11.126126,,,,,,,,,0.00046,0.00826988
+Venezuela,VEN,,,,,,23.545763,,,,,,,,,31.443,0.6113585
+Vietnam,VNM,2.54,Food_Packaging,15.3,25.8,Very_High,11.536045,,,,,,,,,257189.92,2.8812873
+Vanuatu,VUT,0.02,Consumer_Packaging,1.1,63.8,High,,,,,,,,,,1.083,
+Samoa,WSM,0.01,Consumer_Packaging,4.5,49.8,High,8.822335,,,,,,,,,0.28,0.0
+Yemen,YEM,0.43,Consumer_Packaging,0.3,14.2,High,10.004012,,,,,,,,,14326.484,0.025728514
+South Africa,ZAF,1.58,Consumer_Packaging,18.9,26.4,Medium,12.098552,,,,,,,,,8096.859,0.435547
+Zambia,ZMB,0.13,Consumer_Packaging,1.8,6.9,Low,,,,,,,,,,486.88794,
+Zimbabwe,ZWE,0.15,Consumer_Packaging,2.1,9.9,Low,35.839195,,,,,,,,,2213.7583,0.0
